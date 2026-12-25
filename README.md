@@ -19,6 +19,8 @@
 
 > **A single `CLAUDE.md` for product naming methodology. Mine the brand's vocabulary, converge through register pivots, scale to suite architecture when warranted.**
 
+One line installs it as a Claude Code plugin: see [Install](#install).
+
 ## The principle
 
 > "A product's name already lives inside the brand's vocabulary — mine, don't invent."
@@ -50,11 +52,63 @@ Full content: [`CLAUDE.md`](CLAUDE.md).
 
 ## Install
 
+### One line, as a Claude Code plugin
+
+```bash
+claude plugin install naming --marketplace HermeticOrmus/naming-skills
+```
+
+This adds the repo as a marketplace named `naming-skills` and installs its one plugin, `naming`. The plugin carries the one skill of [`skills/`](skills/naming/); Claude Code lists it as `naming:naming`. To see what was installed:
+
+```bash
+claude plugin details naming
+```
+
+The same in two steps:
+
+```bash
+claude plugin marketplace add HermeticOrmus/naming-skills
+claude plugin install naming@naming-skills
+```
+
+To take it out again:
+
+```bash
+claude plugin uninstall naming@naming-skills
+claude plugin marketplace remove naming-skills
+```
+
+### One line, with the `skills` CLI
+
+The [`skills`](https://skills.sh/docs) CLI of the open agent skills ecosystem copies the skill into the current project, for Claude Code and the other agents it knows:
+
+```bash
+npx skills add HermeticOrmus/naming-skills
+```
+
+To list the skills of the repo without installing anything:
+
+```bash
+npx skills add HermeticOrmus/naming-skills --list
+```
+
+### By hand
+
+The methodology as a single `CLAUDE.md` in the current folder:
+
 ```bash
 curl -o CLAUDE.md https://raw.githubusercontent.com/HermeticOrmus/naming-skills/main/CLAUDE.md
 ```
 
-Or as a [Claude Code skill](skills/naming/) or [Cursor rule](.cursor/rules/naming.mdc).
+The skill folder, copied into your personal Claude Code skills:
+
+```bash
+git clone https://github.com/HermeticOrmus/naming-skills
+mkdir -p ~/.claude/skills
+cp -r naming-skills/skills/naming ~/.claude/skills/
+```
+
+For Cursor, copy the [Cursor rule](.cursor/rules/naming.mdc) into your project; see [`CURSOR.md`](CURSOR.md).
 
 ## Scaling to suites
 

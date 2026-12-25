@@ -1,0 +1,15 @@
+{
+  "name": "naming-skills",
+  "description": "One plugin: the naming skill for Claude Code.",
+  "owner": {
+    "name": "HermeticOrmus",
+    "url": "https://github.com/HermeticOrmus"
+  },
+  "plugins": [
+    {
+      "name": "naming",
+      "source": "./",
+      "description": "Product naming methodology: mine the brand's existing vocabulary first, converge through register pivots, scale to suite architecture when the scope expands."
+    }
+  ]
+}

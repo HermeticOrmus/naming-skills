@@ -1,0 +1,12 @@
+{
+  "name": "naming",
+  "description": "Product naming methodology: mine the brand's existing vocabulary first, converge through register pivots, scale to suite architecture when the scope expands.",
+  "author": {
+    "name": "HermeticOrmus",
+    "url": "https://github.com/HermeticOrmus"
+  },
+  "homepage": "https://github.com/HermeticOrmus/naming-skills",
+  "repository": "https://github.com/HermeticOrmus/naming-skills",
+  "license": "MIT",
+  "keywords": ["naming", "product", "branding", "skills"]
+}
